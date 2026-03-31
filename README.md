@@ -148,3 +148,4 @@ docker compose exec postgres psql -U mymoney_user -d mymoney
 3. Diseñar la interfaz en el frontend
 4. Conectar frontend con backend mediante API REST o GraphQL
 # my-money-app
+# my-money-app
